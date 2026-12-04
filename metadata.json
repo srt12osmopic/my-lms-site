@@ -1,0 +1,6 @@
+{
+  "name": "Study Stark",
+  "description": "StudyStark web application for viewing video batches and study resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
